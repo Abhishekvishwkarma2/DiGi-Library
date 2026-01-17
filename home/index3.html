@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DiGi-Library | Library Management System</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            background: #071c34;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Navbar */
+        .navbar {
+            padding: 20px 0;
+        }
+
+        .navbar-brand img {
+            height: 55px;
+        }
+
+        .nav-link {
+            color: white !important;
+            margin-right: 18px;
+            font-weight: 500;
+        }
+
+        .nav-link:hover {
+            color: #ffd43b !important;
+        }
+
+        /* Banner Section */
+        .banner {
+            padding: 120px 0 80px;
+            text-align: left;
+            background: url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+            position: relative;
+        }
+
+        .banner::after {
+            content: "";
+            position: absolute;
+            top:0; left:0; right:0; bottom:0;
+            background: rgba(7, 28, 52, 0.8);
+        }
+
+        .banner .content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .yellow-btn {
+            background: #ffd43b;
+            padding: 10px 22px;
+            border-radius: 30px;
+            color: #000;
+            font-weight: 600;
+        }
+
+        .breadcrumb-section {
+            margin-top: 30px;
+        }
+        .benefit-box {
+    background: #fff;
+    transition: 0.3s;
+}
+
+.benefit-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.benefit-icon {
+    width: 48px;
+    height: 48px;
+}
+
+.benefit-text {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+}
+.footer-section {
+    background: #1f2125;
+    position: relative;
+}
+
+.footer-header {
+    background: #d4a421;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+.footer-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-list li {
+    margin-bottom: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.footer-list li:hover {
+    color: #ffc107;
+}
+
+.iso-img {
+    width: 140px;
+    border-radius: 4px;
+}
+
+.footer-info {
+    background: #3a3d43;
+    color: white;
+    font-size: 13px;
+}
+
+.floating-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #ffc107;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.floating-btn i {
+    font-size: 20px;
+    color: black;
+}
+
+    </style>
+</head>
+
+<body>
+
+<!-- Header Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            <!-- <img src="https://i.postimg.cc/8P5LQ8j7/open-book.png" alt="">  -->
+            <span class="ms-2 fs-4 fw-bold">DiGi-Library</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#">HOME</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">ABOUT</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">FEATURES</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">TECHNOLOGY</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">CLIENTS</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">CONTACT</a></li>
+                <li class="nav-item">
+                    <a class="yellow-btn nav-link text-dark" href="#">LET’S TALK LMS</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Banner Section -->
+<section class="banner">
+    <div class="container content">
+        <h1 class="display-5 fw-bold mt-3">Library Management System | DiGi-Library</h1>
+    </div>
+</section>
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- Left Content -->
+            <div class="col-lg-7">
+                <small class="text-secondary fw-bold">DIGI-LIBRARY</small>
+                <h2 class="fw-bold mt-2 text-dark">LIBRARY MANAGEMENT SYSTEM</h2>
+
+                <p class="mt-3 text-secondary" style="text-align: justify;">
+                   The Library Management System is a digital platform designed to simplify and streamline library operations. It allows users to easily search, borrow, and manage books while helping administrators efficiently handle inventory, member records, and transactions. With an intuitive interface and automated processes, the system improves accessibility, saves time, and enhances the overall library experience.
+                </p>
+
+                <p class="text-secondary" style="text-align: justify;">
+                    If you want it even shorter, more formal, or more creative, I can adjust it!
+                </p>
+                <a href="#" class="btn btn-dark px-4 py-2 rounded-3 mt-3">Enquire Now</a>
+            </div>
+
+            <!-- Right Image -->
+            <div class="col-lg-5 text-center">
+                <img src="images/dashborad_screenshot.png"
+                     alt="Library Management System" class="img-fluid" style="max-width: 380px;">
+            </div>
+
+        </div>
+    </div>
+</section>
+<section class="py-5">
+    <div class="container">
+        <div class="row">
+
+            <!-- RIGHT CONTENT -->
+            <div class="col-lg-12">
+
+                <h5 class="fw-bold">Library Management System (L.M.S)</h5>
+
+                <!-- TOP BUTTONS -->
+                <div class="mt-3 mb-4">
+                    <button class="btn btn-warning rounded-pill px-4 me-2">Why L.M.S</button>
+                    <button class="btn btn-outline-dark rounded-pill px-4 me-2">Key Modules</button>
+                    <button class="btn btn-outline-dark rounded-pill px-4 me-2">Kiosk For L.M.S</button>
+                    <button class="btn btn-outline-dark rounded-pill px-4">Request Quote</button>
+                </div>
+
+                <!-- DESCRIPTION -->
+                <p class="text-white" style="text-align: justify;">
+                    <strong>DiGi-Library Library Management System</strong> is used to convert the existing library 
+                    administrative activities into an IT-based solution that is designed with many features and useful modules. 
+                    These modules help remove all hassles of library management by streamlining the book lending and indexing procedures.
+                </p>
+
+                <p class="text-white" style="text-align: justify;">
+                    The software accommodates a vending system that can be operated remotely and provide the students 
+                    to directly request or track an item. Each item is equipped with RFID tag that can be managed 
+                    through the L.M.S and the same is recorded on the inventory. This information also allows the 
+                    lending process as the librarian can easily study stock and inventory status of the entire library.
+                </p>
+
+                <!-- FEATURES / PRODUCTIVITY / BUSINESS INTELLIGENCE -->
+                <div class="row mt-4">
+
+                    <!-- FEATURES -->
+                    <div class="col-lg-4 mb-3">
+                        <div class="p-3 bg-light shadow-sm rounded-3">
+                            <h6 class="fw-bold text-dark">⭐ Features</h6>
+                            <ul class="small mt-3 text-dark">
+                                <li>Store unlimited books information.</li>
+                                <li>Easy search & quick cataloguing.</li>
+                                <li>Fast book issuance & returns.</li>
+                                <li>Inventory tracking automation.</li>
+                                <li>RFID-based management.</li>
+                                <li>Book cover images storage.</li>
+                                <li>Immediate status display.</li>
+                                <li>Secure user role-based access.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- DEVELOPER PRODUCTIVITY -->
+                    <div class="col-lg-4 mb-3">
+                        <div class="p-3 bg-light shadow-sm rounded-3">
+                            <h6 class="fw-bold text-dark">👨‍💻 Developer Productivity</h6>
+                            <ul class="small mt-3 text-dark">
+                                <li>CLR Integration</li>
+                                <li>Deep XML Integration</li>
+                                <li>Transact-SQL Enhancements</li>
+                                <li>SQL Service Broker</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- BUSINESS INTELLIGENCE -->
+                    <div class="col-lg-4 mb-3">
+                        <div class="p-3 bg-light shadow-sm rounded-3">
+                            <h6 class="fw-bold text-dark">📊 Business Intelligence</h6>
+                            <ul class="small mt-3 text-dark">
+                                <li>Analysis Services</li>
+                                <li>Data Transformation Services</li>
+                                <li>Reporting Services</li>
+                                <li>Data Mining</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+<section class="py-5 bg-light">
+    <div class="container text-center">
+        <h4 class="fw-bold mb-4 text-dark">Library Management System Benefits</h4>
+
+        <div class="row g-4">
+
+            <!-- Single Item -->
+            <div class="col-6 col-md-3">
+                <div class="benefit-box p-3 rounded shadow-sm">
+                    <img src="images/icon1.png" class="benefit-icon mb-2" alt="">
+                    <p class="benefit-text">Highly Flexible</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="benefit-box p-3 rounded shadow-sm">
+                    <img src="images/icon2.png" class="benefit-icon mb-2" alt="">
+                    <p class="benefit-text">Highly Secure</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="benefit-box p-3 rounded shadow-sm">
+                    <img src="images/icon3.png" class="benefit-icon mb-2" alt="">
+                    <p class="benefit-text">Scalable</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="benefit-box p-3 rounded shadow-sm">
+                    <img src="images/icon4.png" class="benefit-icon mb-2" alt="">
+                    <p class="benefit-text">User Friendly</p>
+                </div>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="col-6 col-md-3">
+                <div class="benefit-box p-3 rounded shadow-sm">
+                    <img src="images/icon5.png" class="benefit-icon mb-2" alt="">
+                    <p class="benefit-text">Low Cost</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="benefit-box p-3 rounded shadow-sm">
+                    <img src="images/icon6.png" class="benefit-icon mb-2" alt="">
+                    <p class="benefit-text">Fast Response Time</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="benefit-box p-3 rounded shadow-sm">
+                    <img src="images/icon7.png" class="benefit-icon mb-2" alt="">
+                    <p class="benefit-text">Billing Management</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="benefit-box p-3 rounded shadow-sm">
+                    <img src="images/icon8.png" class="benefit-icon mb-2" alt="">
+                    <p class="benefit-text">Secured Technology</p>
+                </div>
+            </div>
+
+            <!-- Row 3 -->
+            <div class="col-6 col-md-3">
+                <div class="benefit-box p-3 rounded shadow-sm">
+                    <img src="images/icon9.png" class="benefit-icon mb-2" alt="">
+                    <p class="benefit-text">Stock Management</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="benefit-box p-3 rounded shadow-sm">
+                    <img src="images/icon10.png" class="benefit-icon mb-2" alt="">
+                    <p class="benefit-text">No Inventory Cost</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="benefit-box p-3 rounded shadow-sm">
+                    <img src="images/icon11.png" class="benefit-icon mb-2" alt="">
+                    <p class="benefit-text">Biometric</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="benefit-box p-3 rounded shadow-sm">
+                    <img src="images/icon12.png" class="benefit-icon mb-2" alt="">
+                    <p class="benefit-text">Web Based Application</p>
+                </div>
+            </div>
+
+            <!-- Row 4 -->
+            <div class="col-6 col-md-3">
+                <div class="benefit-box p-3 rounded shadow-sm">
+                    <img src="images/icon13.png" class="benefit-icon mb-2" alt="">
+                    <p class="benefit-text">Seamless Communication</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="benefit-box p-3 rounded shadow-sm">
+                    <img src="images/icon14.png" class="benefit-icon mb-2" alt="">
+                    <p class="benefit-text">Multi-Tasking</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="benefit-box p-3 rounded shadow-sm">
+                    <img src="images/icon15.png" class="benefit-icon mb-2" alt="">
+                    <p class="benefit-text">Zero Data Redundancy</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="benefit-box p-3 rounded shadow-sm">
+                    <img src="images/icon16.png" class="benefit-icon mb-2" alt="">
+                    <p class="benefit-text">Complex Reports</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<footer class="footer-section text-light pt-5 pb-4">
+    <!-- Yellow Header Bar -->
+
+    <div class="container mt-4">
+
+        
+
+        <!-- Info bar -->
+        <div class="footer-info text-center py-3 mt-4 rounded-pill">
+           <p>
+          Ajay Singh Building ,  1st Floor , Near Urmila Tower , Opp. VIP Hotel , Bankmore,Dhanbad (JH) India-826001<br>
+          <i class="bi bi-telephone"></i> +91 9431182752 | 
+          <i class="bi bi-envelope"></i> inextdigitalservicespvtltd@gmail.com
+        </p>
+        </div>
+
+        <!-- Bottom copyright -->
+         <div class="d-flex justify-content-center mb-3">
+      <a href="https://www.facebook.com/inextdigitalservicespvtltd?rdid=95H4F3q3DYGl0TRa&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F16TuMF9qen%2F#" class="text-light me-3"><i class="bi bi-facebook"></i></a>
+      <a href="https://x.com/idspvtltd?t=IEwdhu-YJhaLtIhtGOF6PA&s=09" class="text-light me-3"><i class="bi bi-twitter"></i></a>
+      <a href="https://www.instagram.com/inextdigitalservicespvtltd/?igsh=aWF0aGZ5YXlhZHhv#" class="text-light me-3"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="text-light me-3"><i class="bi bi-youtube"></i></a>
+      <a href="https://wa.me/919431182752" class="text-light"><i class="bi bi-whatsapp"></i></a>
+    </div>
+        <div class="text-center mt-3 small">
+            <p class="text-center small mb-0">&copy; 2025 DiGi-Library. All rights reserved. Powered by <a href="https://i-next.net.in/" class="text-primary">Inext Digital Services Pvt Ltd</a></p>
+        </div>
+
+    </div>
+
+    <!-- Floating Button -->
+    <div class="floating-btn">
+        <i class="bi bi-arrow-up"></i>
+    </div>
+</footer>
+<!-- Optional JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

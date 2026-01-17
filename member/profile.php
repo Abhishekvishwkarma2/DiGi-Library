@@ -1,0 +1,153 @@
+<?php
+	include_once('include/config.php');
+    session_start();
+    include_once('login_check.php');
+    $msg="";
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<?php include_once('include/header.php'); ?>
+    <style>
+        .school_logo{
+        width:50px;
+    }
+    </style>
+</head>
+<body>
+	<div class="wrapper">
+		<!-- Sidebar -->
+		<?php include_once('include/sidebar.php'); ?>
+		<!-- End Sidebar -->
+
+		<div class="main-panel">
+			<div class="main-header">
+				<div class="main-header-logo">
+					<!-- Logo Header -->
+					<?php include_once('include/logo_header.php'); ?>
+					<!-- End Logo Header -->
+				</div>
+				<!-- Navbar Header -->
+				<?php include_once('include/topbar.php'); ?>
+				<!-- End Navbar -->
+			</div>
+			
+			<div class="container">
+				<div class="page-inner">
+					<div class="page-header">
+						<h3 class="fw-bold mb-3">Profile</h3>
+						<ul class="breadcrumbs mb-3">
+							<li class="nav-home">
+								<a href="#">
+									<i class="icon-home"></i>
+								</a>
+							</li>
+							<li class="separator">
+								<i class="icon-arrow-right"></i>
+							</li>
+							<li class="nav-item">
+								<a href="#">Profile</a>
+							</li>
+						</ul>
+					</div>
+					<div class="row">
+						<div class="col-sm-12 col-md-12">
+							<div class="card">
+								<!-- <div class="card-header">
+									<div class="card-title">Form Elements</div>
+								</div> -->
+                  				<div class="card-body">
+                                  <?php echo $msg; ?>
+                                <form method="post" action="<?php echo $_SERVER['PHP_SELF']; ?>" enctype="multipart/form-data" autocomplete="off">
+                                    <?php
+                                $id=$_SESSION['id'];
+                                    $sql="SELECT * FROM `member` WHERE `id`='$id'";
+                                     $query=mysqli_query($conn,$sql);
+                                        $row=mysqli_fetch_assoc($query);
+                                            $photo=$row['photo'];
+                                    ?>
+             <input type="hidden" name="id" value="<?php echo $id; ?>">
+                <div class="bg-primary" style="padding:5px;"><h6 class="text-white">Personal Information</h6></div>
+                <div class="form-group">
+                    <label>Card Number</label>
+                    <input type="text" class="form-control" name="card_no" id="card_no" placeholder="Enter Card Number" value="<?php echo $row['card_no']; ?>" readonly>    
+                </div>
+                <div class="form-group">
+                    <!-- <label>Photo<span class="text text-danger">*</span><span>(Upload Only JPG,JPEG,PNG)</span></label></br> -->
+                    <img src="images/<?php echo $photo; ?>" id="previewImage" style="width:150px;height:150px;" >
+                  
+                </div>
+                <div class="form-group">
+                    <label>Session</label>
+                    <input type="text" class="form-control" name="session" id="session" placeholder="Enter Session" value="<?php echo $row['session']; ?>" readonly>    
+                </div>
+                <div class="form-group">
+                    <label>Group<span class="text text-danger">*</span></label>
+                    <select class="form-control" name="group_name" id="group_name" readonly>
+                    <option value="<?php echo $row['group_name']; ?>" selected><?php echo $row['group_name']; ?></option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Member ID <span class="text text-danger">*</span><span id="availability_check_member_id"></span></label>
+                    <input type="text" class="form-control" name="member_id" id="member_id" placeholder="Enter Member ID" value="<?php echo $row['member_id']; ?>" readonly>    
+                </div>
+                <div class="form-group">
+                    <label>Name</label><span class="text-danger">*</span>
+                    <input type="text" class="form-control" name="name" id="name" placeholder="Enter Name" value="<?php echo $row['name']; ?>" readonly>    
+                </div>
+                <div class="form-group">
+                    <label>Username</label><span class="text-danger">*</span></span><span id="availability_check"></span>
+                    <input type="text" class="form-control" name="username" id="username" placeholder="Enter Username" value="<?php echo $row['username']; ?>" readonly>    
+                </div>
+               
+                <div class="form-group">
+                    <label>Address</label>
+                    <textarea  class="form-control" name="address" id="address" placeholder="Enter Address" readonly><?php echo $row['address']; ?></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Course</label>
+                    <input type="text" class="form-control" name="course" id="course" placeholder="Enter Course" value="<?php echo $row['course']; ?>" readonly>  
+                </div>
+                <div class="row">
+                    <div class="form-group col-md-6">
+                        <label>Contact Number</label><span class="text-danger">*</span>
+                        <input type="text" class="form-control" name="contact1" id="contact_number" placeholder="Enter Contact Number" value="<?php echo $row['contact1']; ?>" readonly>  
+                        <span id="mobile_validate"></span>
+                    </div>
+                    <div class="form-group col-md-6">
+                        <label>Alternate Contact Number</label>
+                        <input type="text" class="form-control" name="contact2" id="contact_number" placeholder="Enter Alternate Contact Number" value="<?php echo $row['contact2']; ?>" readonly>
+                        <span id="mobile_validate"></span>  
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Remarks</label>
+                    <textarea  class="form-control" name="remarks" id="remarks" placeholder="Enter Remarks" readonly><?php echo $row['remarks']; ?></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Valid Upto</label>
+                    <input type="date" class="form-control" name="vaid_upto" id="valid_upto" placeholder="Enter Valid Upto" value="<?php echo $row['valid_upto']; ?>" readonly>
+                </div>
+
+            </form>
+                                </div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+			<?php include_once('include/footer.php'); ?>
+		</div>
+		
+		<!-- Custom template | don't include it in your project! -->
+		<?php include_once('include/custom_template.php'); ?>
+		<!-- End Custom template -->
+
+</div>
+
+
+	<!--   Core JS Files   -->
+	<?php include_once('include/script.php'); ?>
+</body>
+</html>

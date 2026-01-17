@@ -1,0 +1,264 @@
+[05-Apr-2025 15:00:49 Asia/Calcutta] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/onlinelib888/public_html/digi_library/member/index.php:9) in /home1/onlinelib888/public_html/digi_library/member/index.php on line 16
+[05-Apr-2025 11:50:35 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 3
+[05-Apr-2025 11:50:35 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 6
+[05-Apr-2025 11:50:36 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 3
+[05-Apr-2025 11:50:36 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 6
+[05-Apr-2025 11:50:38 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 3
+[05-Apr-2025 11:50:38 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 6
+[05-Apr-2025 11:50:39 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 4
+[05-Apr-2025 11:50:39 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 3
+[05-Apr-2025 11:50:39 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 6
+[05-Apr-2025 11:50:39 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 59
+[05-Apr-2025 11:50:39 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 60
+[05-Apr-2025 11:50:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'THEN (DATEDIFF(CURDATE(), book_issue_date) - )
+        ELSE 0 
+    END AS overdu' at line 9 in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php:81
+Stack trace:
+#0 /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php(81): mysqli_query(Object(mysqli), 'SELECT \n    acc...')
+#1 {main}
+  thrown in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 81
+[05-Apr-2025 12:05:13 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 4
+[05-Apr-2025 12:05:13 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 3
+[05-Apr-2025 12:05:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 6
+[05-Apr-2025 12:05:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 59
+[05-Apr-2025 12:05:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 60
+[05-Apr-2025 12:05:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'THEN (DATEDIFF(CURDATE(), book_issue_date) - )
+        ELSE 0 
+    END AS overdu' at line 9 in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php:81
+Stack trace:
+#0 /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php(81): mysqli_query(Object(mysqli), 'SELECT \n    acc...')
+#1 {main}
+  thrown in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 81
+[05-Apr-2025 12:05:43 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 4
+[05-Apr-2025 12:05:43 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 3
+[05-Apr-2025 12:05:43 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 6
+[05-Apr-2025 12:05:43 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 59
+[05-Apr-2025 12:05:43 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 60
+[05-Apr-2025 12:05:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'THEN (DATEDIFF(CURDATE(), book_issue_date) - )
+        ELSE 0 
+    END AS overdu' at line 9 in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php:81
+Stack trace:
+#0 /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php(81): mysqli_query(Object(mysqli), 'SELECT \n    acc...')
+#1 {main}
+  thrown in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 81
+[05-Apr-2025 12:07:38 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 4
+[05-Apr-2025 12:07:38 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 3
+[05-Apr-2025 12:07:38 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 6
+[05-Apr-2025 12:07:38 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 59
+[05-Apr-2025 12:07:38 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 60
+[05-Apr-2025 12:07:38 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:07:38 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:07:38 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:07:38 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:07:38 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:07:38 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:07:38 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:07:38 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:07:38 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:07:38 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:08:00 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 4
+[05-Apr-2025 12:08:00 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 3
+[05-Apr-2025 12:08:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 6
+[05-Apr-2025 12:08:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 59
+[05-Apr-2025 12:08:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 60
+[05-Apr-2025 12:08:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:08:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:08:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:08:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:08:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:08:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:08:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:08:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:08:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:08:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:08:13 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 4
+[05-Apr-2025 12:08:13 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 3
+[05-Apr-2025 12:08:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 6
+[05-Apr-2025 12:08:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 59
+[05-Apr-2025 12:08:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 60
+[05-Apr-2025 12:08:13 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:08:13 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:08:13 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:08:13 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:08:13 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:08:13 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:08:13 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:08:13 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:08:13 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:08:13 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 4
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 3
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 6
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 59
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 60
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 65
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 65
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 65
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 65
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 65
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 65
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 65
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 65
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 65
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 65
+[05-Apr-2025 12:09:26 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:11:23 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 4
+[05-Apr-2025 12:11:23 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 3
+[05-Apr-2025 12:11:23 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 6
+[05-Apr-2025 12:11:23 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 59
+[05-Apr-2025 12:11:23 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 60
+[05-Apr-2025 12:11:23 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:23 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:23 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:23 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:23 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:23 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:23 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:23 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:23 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:23 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:53 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 4
+[05-Apr-2025 12:11:53 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 3
+[05-Apr-2025 12:11:53 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 6
+[05-Apr-2025 12:11:53 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 59
+[05-Apr-2025 12:11:53 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 60
+[05-Apr-2025 12:11:53 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:53 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:53 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:53 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:53 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:53 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:53 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:53 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:53 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:11:53 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:13:04 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 4
+[05-Apr-2025 12:13:04 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 3
+[05-Apr-2025 12:13:04 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 6
+[05-Apr-2025 12:13:04 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 59
+[05-Apr-2025 12:13:04 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 60
+[05-Apr-2025 12:13:04 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:13:04 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:13:04 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:13:04 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:13:04 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:13:04 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:13:04 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:13:04 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:13:04 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:13:04 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:16:35 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 4
+[05-Apr-2025 12:16:35 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 3
+[05-Apr-2025 12:16:35 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 6
+[05-Apr-2025 12:16:35 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 59
+[05-Apr-2025 12:16:35 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 60
+[05-Apr-2025 12:16:35 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:16:35 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:16:35 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:16:35 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:16:35 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:16:35 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:16:35 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:16:35 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:16:35 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:16:35 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:17:14 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 4
+[05-Apr-2025 12:17:14 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 3
+[05-Apr-2025 12:17:14 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 6
+[05-Apr-2025 12:17:14 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 60
+[05-Apr-2025 12:17:14 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 61
+[05-Apr-2025 12:17:14 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:14 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:14 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:14 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:14 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:14 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:14 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:14 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:14 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:14 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:21 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/logout.php on line 4
+[05-Apr-2025 12:17:33 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:33 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:33 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:33 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:33 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:33 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:33 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:33 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:33 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:17:33 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 75
+[05-Apr-2025 12:18:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:00 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:21 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:21 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:21 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:21 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:21 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:21 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:21 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:21 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:21 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:18:21 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:19:15 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:19:15 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:19:15 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:19:15 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:19:15 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:19:15 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:19:15 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:19:15 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:19:15 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:19:15 UTC] PHP Warning:  Undefined array key "fine" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 74
+[05-Apr-2025 12:20:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'Book Issue/Return Log
+Library Management System | DiGiLibrary (1.0)
+Book Issue/R' at line 1 in /home1/onlinelib888/public_html/digi_library/member/query.php:84
+Stack trace:
+#0 /home1/onlinelib888/public_html/digi_library/member/query.php(84): mysqli_query(Object(mysqli), '\n Book Issue/Re...')
+#1 {main}
+  thrown in /home1/onlinelib888/public_html/digi_library/member/query.php on line 84
+[09-Apr-2025 12:14:01 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 4
+[09-Apr-2025 12:14:01 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 3
+[09-Apr-2025 12:14:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/include/topbar.php on line 6
+[09-Apr-2025 12:14:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 59
+[09-Apr-2025 12:14:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home1/onlinelib888/public_html/digi_library/member/book_issue_return.php on line 60
+[09-Apr-2025 12:21:55 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/logout.php on line 4
+[09-Apr-2025 12:25:03 UTC] PHP Warning:  Undefined array key "certificate_number" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 86
+[09-Apr-2025 12:25:03 UTC] PHP Warning:  Undefined array key "registration_number" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 89
+[09-Apr-2025 12:25:03 UTC] PHP Warning:  Undefined array key "photo" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 91
+[09-Apr-2025 13:32:05 UTC] PHP Warning:  Undefined array key "certificate_number" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 86
+[09-Apr-2025 13:32:05 UTC] PHP Warning:  Undefined array key "registration_number" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 89
+[09-Apr-2025 13:32:05 UTC] PHP Warning:  Undefined array key "photo" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 91
+[09-Apr-2025 13:32:35 UTC] PHP Warning:  Undefined array key "certificate_number" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 86
+[09-Apr-2025 13:32:35 UTC] PHP Warning:  Undefined array key "registration_number" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 89
+[09-Apr-2025 13:32:35 UTC] PHP Warning:  Undefined array key "photo" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 91
+[09-Apr-2025 13:33:55 UTC] PHP Warning:  Undefined array key "certificate_number" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 86
+[09-Apr-2025 13:33:55 UTC] PHP Warning:  Undefined array key "registration_number" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 89
+[09-Apr-2025 13:33:55 UTC] PHP Warning:  Undefined array key "photo" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 91
+[09-Apr-2025 13:34:03 UTC] PHP Warning:  Undefined array key "certificate_number" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 86
+[09-Apr-2025 13:34:03 UTC] PHP Warning:  Undefined array key "registration_number" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 89
+[09-Apr-2025 13:34:03 UTC] PHP Warning:  Undefined array key "photo" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 91
+[12-Apr-2025 11:10:56 UTC] PHP Warning:  Undefined array key "certificate_number" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 86
+[12-Apr-2025 11:10:56 UTC] PHP Warning:  Undefined array key "registration_number" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 89
+[12-Apr-2025 11:44:28 UTC] PHP Warning:  Undefined array key "id" in /home1/onlinelib888/public_html/digi_library/member/logout.php on line 4
+[12-Apr-2025 13:52:36 UTC] PHP Warning:  Undefined array key "certificate_number" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 86
+[12-Apr-2025 13:52:36 UTC] PHP Warning:  Undefined array key "registration_number" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 89
+[12-Apr-2025 13:53:26 UTC] PHP Warning:  Undefined array key "certificate_number" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 86
+[12-Apr-2025 13:53:26 UTC] PHP Warning:  Undefined array key "registration_number" in /home1/onlinelib888/public_html/digi_library/member/id_card.php on line 89

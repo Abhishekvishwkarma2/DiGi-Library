@@ -1,0 +1,17 @@
+{
+    "name": "user/lms",
+    "autoload": {
+        "psr-4": {
+            "User\\Lms\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "abhishek"
+        }
+    ],
+    "require": {
+        "phpoffice/phpspreadsheet": "^2.1",
+        "picqer/php-barcode-generator": "^2.4"
+    }
+}
